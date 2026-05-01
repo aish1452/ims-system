@@ -1,0 +1,16 @@
+{
+  "name": "ims-system",
+  "version": "1.0.0",
+   "type": "module",
+  "description": "This project implements a resilient Incident Management System (IMS) designed to ingest high-volume signals from a distributed system, process them asynchronously, and manage incidents through a structured workflow with mandatory Root Cause Analysis (RCA).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.15.2"
+  }
+}

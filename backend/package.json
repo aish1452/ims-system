@@ -1,0 +1,18 @@
+{
+  "name": "ims-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/api/server.js",
+  "scripts": {
+    "start": "node src/api/server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^8.5.0",
+    "fastify": "^4.0.0",
+    "ioredis": "^5.10.1",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^9.6.1",
+    "pg": "^8.20.0",
+    "redis": "^5.12.1"
+  }
+}
